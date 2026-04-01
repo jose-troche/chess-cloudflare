@@ -1,0 +1,15 @@
+.wrangler
+node_modules
+dist
+*.log
+*.env
+.DS_Store
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.bak
+*.tmp
+*.cache
+*.zip
